@@ -24,8 +24,14 @@
   <p>L'accesso ai dati bancari avviene solo dopo l'autenticazione e l'autorizzazione dell'utente presso la propria banca o presso il relativo prestatore di servizi di pagamento. Il progetto non richiede né intende raccogliere direttamente le password bancarie dell'utente.</p>
   <p>I servizi di terze parti coinvolti, inclusi eventuali prestatori di servizi di informazione sui conti e servizi di archiviazione o sincronizzazione scelti dall'utente, trattano i dati secondo le proprie condizioni e informative privacy.</p>
 
+  <h2>Utilizzo dei dati Google</h2>
+  <p>Il progetto utilizza le API Google Sheets con lo scope OAuth <code>https://www.googleapis.com/auth/drive.file</code>. Questo permesso è utilizzato per creare e aggiornare il foglio di lavoro del progetto e per accedere ai file creati o selezionati dall'utente tramite l'applicazione; non è richiesto un accesso generale a tutti i file di Google Drive.</p>
+  <p>I dati Google trattati possono includere il nome e l'identificativo del foglio di lavoro e i valori delle celle del foglio del progetto. Queste informazioni sono utilizzate esclusivamente per importare, organizzare, aggiornare e riepilogare i dati finanziari dell'utente. Non sono vendute, utilizzate per pubblicità o trasferite a soggetti terzi dal progetto, salvo i servizi tecnici necessari a fornire le API Google e gli eventuali servizi esterni che l'utente decide autonomamente di collegare al proprio Drive.</p>
+  <p>Se l'utente autorizza separatamente un assistente o un altro servizio esterno ad accedere ai propri file Google Drive, tale servizio può leggere il foglio secondo i permessi concessi. Il relativo trattamento è disciplinato dalle condizioni e dall'informativa privacy di quel servizio, che l'utente deve consultare separatamente.</p>
+  <p>L'accesso OAuth può essere revocato dall'utente dalle impostazioni di sicurezza del proprio Account Google. La revoca impedisce al progetto di continuare ad accedere alle API finché non viene autorizzato nuovamente.</p>
+
   <h2>Conservazione e sicurezza</h2>
-  <p>I dati sono destinati all'uso personale dell'utente e possono essere conservati localmente o in servizi di archiviazione scelti e configurati dall'utente. L'utente è responsabile della protezione del proprio dispositivo, delle credenziali, delle chiavi di accesso e delle copie dei dati. Le chiavi private e i segreti applicativi non devono essere pubblicati nel repository.</p>
+  <p>I dati bancari sono conservati nel dispositivo dell'utente (in file locali e in un database SQLite) e nel foglio Google Sheets del progetto presente nel suo Google Drive. Il token OAuth viene conservato localmente nella cartella dati dell'applicazione. L'utente è responsabile della protezione del dispositivo, delle credenziali, delle chiavi di accesso e delle copie dei dati. Le chiavi private e i segreti applicativi non devono essere pubblicati nel repository.</p>
 
   <h2>Comunicazione e diffusione</h2>
   <p>Il progetto non è destinato alla vendita, alla condivisione o alla diffusione dei dati finanziari. Non è un servizio offerto al pubblico e non prevede utenti terzi.</p>
